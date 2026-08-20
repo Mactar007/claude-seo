@@ -31,6 +31,12 @@ venv/
 env/
 .env/
 
+# claude-seo manual-mode runtime data (bin/claude-seo setup, "manual" data_dir
+# per scripts/runtime.py _data_dir()): Chromium download + runtime state.
+# Lands in the repo root only when running from a manual git checkout.
+ms-playwright/
+runtime-state.json
+
 # Secrets and credentials (NEVER commit these)
 .env
 .env.*
